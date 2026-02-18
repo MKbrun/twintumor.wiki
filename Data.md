@@ -1,6 +1,6 @@
 Prerequisites
 
-Repository / Folder Structure
+Folder Structure
 
 Install Dependencies
 
