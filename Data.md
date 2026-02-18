@@ -2,8 +2,8 @@ Prerequisites
 
 Folder Structure
 
-Install Dependencies
+Dependencies
 
-How to Run (Typical Commands)
+How to Run
 
 Expected Outputs
